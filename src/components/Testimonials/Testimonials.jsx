@@ -44,10 +44,7 @@ const slideForward = () => {
                         </div>
                         <p>Lorem ipsum dolor, sit amet consectetur 
                             adipisicing elit. Quo omnis, et provident
-                             dolor commodi veniam illum consequatur
-                              laudantium odit repellendus obcaecati
-                               exercitationem voluptatum fuga delectus 
-                            totam optio harum accusamus labore.</p>
+                             dolor commodi veniam .</p>
                     </div>
                 </li>
                  <li>

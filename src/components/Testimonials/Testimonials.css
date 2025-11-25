@@ -71,7 +71,7 @@
 
 
 /*------------media query--------------*/
-
+/* 
 @media (max-width : 800px){
     .Testimonials{
         padding: 0 40px;
@@ -105,4 +105,37 @@
         .slider p{
             font-size: 12px;
         }
+} */
+ /* RESPONSIVE FIX */
+@media (max-width: 768px) {
+  .slider ul {
+    width: 400%; /* 4 slides */
+  }
+  .Testimonials{
+    padding: 20px;
+  }
+  .slider ul li {
+    width: 100%; /* 1 slide at a time */
+  }
+
+  .next-btn, .back-btn {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .slide {
+    padding: 20px;
+  }
+
+  .slide p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
 }
